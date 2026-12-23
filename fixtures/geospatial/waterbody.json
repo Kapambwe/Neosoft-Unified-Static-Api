@@ -1,0 +1,13 @@
+{
+  "publicId": "",
+  "name": "",
+  "waterBodyType": "",
+  "catchment": null,
+  "areaHectares": null,
+  "qualityStatus": null,
+  "geometryJson": null,
+  "geometryPrivacy": "Hidden",
+  "quality": "Estimated",
+  "lastUpdatedAt": "2026-12-21T00:00:00Z",
+  "lineage": []
+}

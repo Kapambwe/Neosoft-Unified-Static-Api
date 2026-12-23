@@ -1,0 +1,565 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1022614141",
+        "name": "Kafulafuta",
+        "name_en": null,
+        "waterway": "river",
+        "covered": null,
+        "width": null,
+        "depth": null,
+        "layer": "-1",
+        "blockage": null,
+        "tunnel": "yes",
+        "natural_class": null,
+        "water": null,
+        "source": "HOTOSM Zambia Waterways, derived from OpenStreetMap",
+        "adm0_pcode": "ZMB",
+        "adm0_name": "Zambia",
+        "adm1_pcode": "ZM102",
+        "adm1_name": "Copperbelt",
+        "adm2_pcode": "ZM102007",
+        "adm2_name": "Masaiti",
+        "adm3_pcode": "ZM102007029",
+        "adm3_name": "Masaiti",
+        "adm4_pcode": "ZM102007029012",
+        "adm4_name": "Shimibanga",
+        "name_latin": "Kafulafuta",
+        "__pipeline": {
+          "datasetId": "zambia-waterways",
+          "sourceFeatureId": "way/1022614141",
+          "sourceSha256": "d2b1ee200251f08bf02d191450f37732162136a0d9c49a88e25ffe491ecfb6b5",
+          "sourceSystem": "HOTOSM-OpenStreetMap",
+          "licenseId": "ODbL-1.0",
+          "pipelineVersion": "0.1.0"
+        },
+        "province": "Copperbelt",
+        "district": "Masaiti",
+        "sourceLicense": "ODbL-1.0",
+        "sourceSnapshotDate": "2026-12-01",
+        "caveat": "Source-derived local preview record from the HOTOSM Zambia Waterways export. Volunteer mapping coverage and attributes vary. The pipeline registry marks this dataset as not approved for production publication."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.4270282,
+            -13.3525527
+          ],
+          [
+            28.4259634,
+            -13.3508191
+          ]
+        ]
+      },
+      "id": "way/1022614141"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1173127182",
+        "name": "Bua",
+        "name_en": null,
+        "waterway": "river",
+        "covered": null,
+        "width": null,
+        "depth": null,
+        "layer": "-1",
+        "blockage": null,
+        "tunnel": "culvert",
+        "natural_class": null,
+        "water": null,
+        "source": "HOTOSM Zambia Waterways, derived from OpenStreetMap",
+        "adm0_pcode": "ZMB",
+        "adm0_name": "Zambia",
+        "adm1_pcode": "ZM103",
+        "adm1_name": "Eastern",
+        "adm2_pcode": "ZM103009",
+        "adm2_name": "Vubwi",
+        "adm3_pcode": "ZM103009055",
+        "adm3_name": "Vubwi",
+        "adm4_pcode": "ZM103009055004",
+        "adm4_name": "Matemba",
+        "name_latin": "Bua",
+        "__pipeline": {
+          "datasetId": "zambia-waterways",
+          "sourceFeatureId": "way/1173127182",
+          "sourceSha256": "d2b1ee200251f08bf02d191450f37732162136a0d9c49a88e25ffe491ecfb6b5",
+          "sourceSystem": "HOTOSM-OpenStreetMap",
+          "licenseId": "ODbL-1.0",
+          "pipelineVersion": "0.1.0"
+        },
+        "province": "Eastern",
+        "district": "Vubwi",
+        "sourceLicense": "ODbL-1.0",
+        "sourceSnapshotDate": "2026-12-01",
+        "caveat": "Source-derived local preview record from the HOTOSM Zambia Waterways export. Volunteer mapping coverage and attributes vary. The pipeline registry marks this dataset as not approved for production publication."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            32.8901783,
+            -13.8113544
+          ],
+          [
+            32.8903192,
+            -13.8113824
+          ]
+        ]
+      },
+      "id": "way/1173127182"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1198300001",
+        "name": "Chalimbana",
+        "name_en": null,
+        "waterway": "river",
+        "covered": null,
+        "width": null,
+        "depth": null,
+        "layer": "-1",
+        "blockage": null,
+        "tunnel": "culvert",
+        "natural_class": null,
+        "water": null,
+        "source": "HOTOSM Zambia Waterways, derived from OpenStreetMap",
+        "adm0_pcode": "ZMB",
+        "adm0_name": "Zambia",
+        "adm1_pcode": "ZM105",
+        "adm1_name": "Lusaka",
+        "adm2_pcode": "ZM105003",
+        "adm2_name": "Chongwe",
+        "adm3_pcode": "ZM105003073",
+        "adm3_name": "Chongwe",
+        "adm4_pcode": "ZM105003073014",
+        "adm4_name": "Chainda",
+        "name_latin": "Chalimbana",
+        "__pipeline": {
+          "datasetId": "zambia-waterways",
+          "sourceFeatureId": "way/1198300001",
+          "sourceSha256": "d2b1ee200251f08bf02d191450f37732162136a0d9c49a88e25ffe491ecfb6b5",
+          "sourceSystem": "HOTOSM-OpenStreetMap",
+          "licenseId": "ODbL-1.0",
+          "pipelineVersion": "0.1.0"
+        },
+        "province": "Lusaka",
+        "district": "Chongwe",
+        "sourceLicense": "ODbL-1.0",
+        "sourceSnapshotDate": "2026-12-01",
+        "caveat": "Source-derived local preview record from the HOTOSM Zambia Waterways export. Volunteer mapping coverage and attributes vary. The pipeline registry marks this dataset as not approved for production publication."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.54209,
+            -15.3769689
+          ],
+          [
+            28.5421447,
+            -15.3769233
+          ]
+        ]
+      },
+      "id": "way/1198300001"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1280904520",
+        "name": "Mwambala",
+        "name_en": null,
+        "waterway": "river",
+        "covered": null,
+        "width": null,
+        "depth": null,
+        "layer": "-1",
+        "blockage": null,
+        "tunnel": "culvert",
+        "natural_class": null,
+        "water": null,
+        "source": "HOTOSM Zambia Waterways, derived from OpenStreetMap",
+        "adm0_pcode": "ZMB",
+        "adm0_name": "Zambia",
+        "adm1_pcode": "ZM107",
+        "adm1_name": "Northern",
+        "adm2_pcode": "ZM107005",
+        "adm2_name": "Mbala",
+        "adm3_pcode": "ZM107005101",
+        "adm3_name": "Mbala",
+        "adm4_pcode": "ZM107005101008",
+        "adm4_name": "Lwandi",
+        "name_latin": "Mwambala",
+        "__pipeline": {
+          "datasetId": "zambia-waterways",
+          "sourceFeatureId": "way/1280904520",
+          "sourceSha256": "d2b1ee200251f08bf02d191450f37732162136a0d9c49a88e25ffe491ecfb6b5",
+          "sourceSystem": "HOTOSM-OpenStreetMap",
+          "licenseId": "ODbL-1.0",
+          "pipelineVersion": "0.1.0"
+        },
+        "province": "Northern",
+        "district": "Mbala",
+        "sourceLicense": "ODbL-1.0",
+        "sourceSnapshotDate": "2026-12-01",
+        "caveat": "Source-derived local preview record from the HOTOSM Zambia Waterways export. Volunteer mapping coverage and attributes vary. The pipeline registry marks this dataset as not approved for production publication."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            31.7130765,
+            -9.0194327
+          ],
+          [
+            31.7130218,
+            -9.019394
+          ]
+        ]
+      },
+      "id": "way/1280904520"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1364289186",
+        "name": "Mwemba",
+        "name_en": null,
+        "waterway": "river",
+        "covered": null,
+        "width": null,
+        "depth": null,
+        "layer": "-1",
+        "blockage": null,
+        "tunnel": "culvert",
+        "natural_class": null,
+        "water": null,
+        "source": "HOTOSM Zambia Waterways, derived from OpenStreetMap",
+        "adm0_pcode": "ZMB",
+        "adm0_name": "Zambia",
+        "adm1_pcode": "ZM109",
+        "adm1_name": "Southern",
+        "adm2_pcode": "ZM109004",
+        "adm2_name": "Kalomo",
+        "adm3_pcode": "ZM109004125",
+        "adm3_name": "Kalomo Central",
+        "adm4_pcode": "ZM109004125016",
+        "adm4_name": "Namwianga",
+        "name_latin": "Mwemba",
+        "__pipeline": {
+          "datasetId": "zambia-waterways",
+          "sourceFeatureId": "way/1364289186",
+          "sourceSha256": "d2b1ee200251f08bf02d191450f37732162136a0d9c49a88e25ffe491ecfb6b5",
+          "sourceSystem": "HOTOSM-OpenStreetMap",
+          "licenseId": "ODbL-1.0",
+          "pipelineVersion": "0.1.0"
+        },
+        "province": "Southern",
+        "district": "Kalomo",
+        "sourceLicense": "ODbL-1.0",
+        "sourceSnapshotDate": "2026-12-01",
+        "caveat": "Source-derived local preview record from the HOTOSM Zambia Waterways export. Volunteer mapping coverage and attributes vary. The pipeline registry marks this dataset as not approved for production publication."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            26.7238899,
+            -17.084342
+          ],
+          [
+            26.7238079,
+            -17.0844012
+          ]
+        ]
+      },
+      "id": "way/1364289186"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1581261092",
+        "name": "Kafue",
+        "name_en": null,
+        "waterway": "river",
+        "covered": null,
+        "width": null,
+        "depth": null,
+        "layer": null,
+        "blockage": null,
+        "tunnel": null,
+        "natural_class": null,
+        "water": null,
+        "source": "HOTOSM Zambia Waterways, derived from OpenStreetMap",
+        "adm0_pcode": "ZMB",
+        "adm0_name": "Zambia",
+        "adm1_pcode": "ZM101",
+        "adm1_name": "Central",
+        "adm2_pcode": "ZM101009",
+        "adm2_name": "Mumbwa",
+        "adm3_pcode": "ZM101009011",
+        "adm3_name": "Mumbwa",
+        "adm4_pcode": "ZM101009011001",
+        "adm4_name": "Nalusanga",
+        "name_latin": "Kafue",
+        "__pipeline": {
+          "datasetId": "zambia-waterways",
+          "sourceFeatureId": "way/1581261092",
+          "sourceSha256": "d2b1ee200251f08bf02d191450f37732162136a0d9c49a88e25ffe491ecfb6b5",
+          "sourceSystem": "HOTOSM-OpenStreetMap",
+          "licenseId": "ODbL-1.0",
+          "pipelineVersion": "0.1.0"
+        },
+        "province": "Central",
+        "district": "Mumbwa",
+        "sourceLicense": "ODbL-1.0",
+        "sourceSnapshotDate": "2026-12-01",
+        "caveat": "Source-derived local preview record from the HOTOSM Zambia Waterways export. Volunteer mapping coverage and attributes vary. The pipeline registry marks this dataset as not approved for production publication."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.9131801,
+            -14.9448701
+          ],
+          [
+            25.9131551,
+            -14.9450076
+          ]
+        ]
+      },
+      "id": "way/1581261092"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/694007231",
+        "name": "Mutanda",
+        "name_en": null,
+        "waterway": "river",
+        "covered": null,
+        "width": null,
+        "depth": null,
+        "layer": null,
+        "blockage": null,
+        "tunnel": null,
+        "natural_class": null,
+        "water": null,
+        "source": "HOTOSM Zambia Waterways, derived from OpenStreetMap",
+        "adm0_pcode": "ZMB",
+        "adm0_name": "Zambia",
+        "adm1_pcode": "ZM108",
+        "adm1_name": "North-Western",
+        "adm2_pcode": "ZM108008",
+        "adm2_name": "Solwezi",
+        "adm3_pcode": "ZM108008115",
+        "adm3_name": "Solwezi",
+        "adm4_pcode": "ZM108008115004",
+        "adm4_name": "Sandang'ombe",
+        "name_latin": "Mutanda",
+        "__pipeline": {
+          "datasetId": "zambia-waterways",
+          "sourceFeatureId": "way/694007231",
+          "sourceSha256": "d2b1ee200251f08bf02d191450f37732162136a0d9c49a88e25ffe491ecfb6b5",
+          "sourceSystem": "HOTOSM-OpenStreetMap",
+          "licenseId": "ODbL-1.0",
+          "pipelineVersion": "0.1.0"
+        },
+        "province": "North-Western",
+        "district": "Solwezi",
+        "sourceLicense": "ODbL-1.0",
+        "sourceSnapshotDate": "2026-12-01",
+        "caveat": "Source-derived local preview record from the HOTOSM Zambia Waterways export. Volunteer mapping coverage and attributes vary. The pipeline registry marks this dataset as not approved for production publication."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            26.40431,
+            -12.541259
+          ],
+          [
+            26.4041067,
+            -12.5415527
+          ]
+        ]
+      },
+      "id": "way/694007231"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/705125014",
+        "name": "Mwatishi",
+        "name_en": null,
+        "waterway": "river",
+        "covered": null,
+        "width": null,
+        "depth": null,
+        "layer": "-1",
+        "blockage": null,
+        "tunnel": "culvert",
+        "natural_class": null,
+        "water": null,
+        "source": "HOTOSM Zambia Waterways, derived from OpenStreetMap",
+        "adm0_pcode": "ZMB",
+        "adm0_name": "Zambia",
+        "adm1_pcode": "ZM104",
+        "adm1_name": "Luapula",
+        "adm2_pcode": "ZM104010",
+        "adm2_name": "Nchelenge",
+        "adm3_pcode": "ZM104010068",
+        "adm3_name": "Nchelenge",
+        "adm4_pcode": "ZM104010068003",
+        "adm4_name": "Mwatishi",
+        "name_latin": "Mwatishi",
+        "__pipeline": {
+          "datasetId": "zambia-waterways",
+          "sourceFeatureId": "way/705125014",
+          "sourceSha256": "d2b1ee200251f08bf02d191450f37732162136a0d9c49a88e25ffe491ecfb6b5",
+          "sourceSystem": "HOTOSM-OpenStreetMap",
+          "licenseId": "ODbL-1.0",
+          "pipelineVersion": "0.1.0"
+        },
+        "province": "Luapula",
+        "district": "Nchelenge",
+        "sourceLicense": "ODbL-1.0",
+        "sourceSnapshotDate": "2026-12-01",
+        "caveat": "Source-derived local preview record from the HOTOSM Zambia Waterways export. Volunteer mapping coverage and attributes vary. The pipeline registry marks this dataset as not approved for production publication."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.8085198,
+            -9.2542267
+          ],
+          [
+            28.8083295,
+            -9.2541218
+          ]
+        ]
+      },
+      "id": "way/705125014"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/738268708",
+        "name": "Loanja",
+        "name_en": null,
+        "waterway": "river",
+        "covered": null,
+        "width": null,
+        "depth": null,
+        "layer": "-1",
+        "blockage": null,
+        "tunnel": "culvert",
+        "natural_class": null,
+        "water": null,
+        "source": "HOTOSM Zambia Waterways, derived from OpenStreetMap",
+        "adm0_pcode": "ZMB",
+        "adm0_name": "Zambia",
+        "adm1_pcode": "ZM110",
+        "adm1_name": "Western",
+        "adm2_pcode": "ZM110009",
+        "adm2_name": "Mwandi",
+        "adm3_pcode": "ZM110009149",
+        "adm3_name": "Mwandi",
+        "adm4_pcode": "ZM110009149009",
+        "adm4_name": "Mabumbu",
+        "name_latin": "Loanja",
+        "__pipeline": {
+          "datasetId": "zambia-waterways",
+          "sourceFeatureId": "way/738268708",
+          "sourceSha256": "d2b1ee200251f08bf02d191450f37732162136a0d9c49a88e25ffe491ecfb6b5",
+          "sourceSystem": "HOTOSM-OpenStreetMap",
+          "licenseId": "ODbL-1.0",
+          "pipelineVersion": "0.1.0"
+        },
+        "province": "Western",
+        "district": "Mwandi",
+        "sourceLicense": "ODbL-1.0",
+        "sourceSnapshotDate": "2026-12-01",
+        "caveat": "Source-derived local preview record from the HOTOSM Zambia Waterways export. Volunteer mapping coverage and attributes vary. The pipeline registry marks this dataset as not approved for production publication."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.9327756,
+            -17.4660793
+          ],
+          [
+            24.9328212,
+            -17.4661919
+          ]
+        ]
+      },
+      "id": "way/738268708"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/999532608",
+        "name": "Luanga",
+        "name_en": null,
+        "waterway": "river",
+        "covered": null,
+        "width": null,
+        "depth": null,
+        "layer": "-1",
+        "blockage": null,
+        "tunnel": "culvert",
+        "natural_class": null,
+        "water": null,
+        "source": "HOTOSM Zambia Waterways, derived from OpenStreetMap",
+        "adm0_pcode": "ZMB",
+        "adm0_name": "Zambia",
+        "adm1_pcode": "ZM106",
+        "adm1_name": "Muchinga",
+        "adm2_pcode": "ZM106005",
+        "adm2_name": "Mpika",
+        "adm3_pcode": "ZM106005092",
+        "adm3_name": "Mpika",
+        "adm4_pcode": "ZM106005092002",
+        "adm4_name": "Mutekwe",
+        "name_latin": "Luanga",
+        "__pipeline": {
+          "datasetId": "zambia-waterways",
+          "sourceFeatureId": "way/999532608",
+          "sourceSha256": "d2b1ee200251f08bf02d191450f37732162136a0d9c49a88e25ffe491ecfb6b5",
+          "sourceSystem": "HOTOSM-OpenStreetMap",
+          "licenseId": "ODbL-1.0",
+          "pipelineVersion": "0.1.0"
+        },
+        "province": "Muchinga",
+        "district": "Mpika",
+        "sourceLicense": "ODbL-1.0",
+        "sourceSnapshotDate": "2026-12-01",
+        "caveat": "Source-derived local preview record from the HOTOSM Zambia Waterways export. Volunteer mapping coverage and attributes vary. The pipeline registry marks this dataset as not approved for production publication."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            32.1757351,
+            -11.763999
+          ],
+          [
+            32.1756781,
+            -11.7639682
+          ]
+        ]
+      },
+      "id": "way/999532608"
+    }
+  ]
+}

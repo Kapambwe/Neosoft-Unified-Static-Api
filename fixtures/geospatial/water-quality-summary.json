@@ -1,0 +1,10 @@
+{
+  "observedAt": null,
+  "reportingStations": 0,
+  "averageQualityIndex": null,
+  "overallStatus": "Unavailable",
+  "qualityObservations": 0,
+  "catchment": null,
+  "quality": "Estimated",
+  "lineage": []
+}

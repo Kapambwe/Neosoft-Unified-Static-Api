@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-12-23T12:00:00Z",
+  "sourceWaterwaysManifest": "source-manifest.json",
+  "waterwayResponseCounts": {
+    "features": 50,
+    "geometries": 50,
+    "waterbodies": 30
+  },
+  "notes": [
+    "No water observations, volume, level, quality, risk, or H3 measures are inferred from mapped geometry.",
+    "Source-derived water previews are not approved for production publication."
+  ]
+}

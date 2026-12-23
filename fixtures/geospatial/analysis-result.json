@@ -1,0 +1,18 @@
+{
+  "analysisId": "static-preview-analysis",
+  "operation": "Coverage",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "metrics": [],
+  "features": {
+    "type": "FeatureCollection",
+    "features": []
+  },
+  "observations": [],
+  "caveats": [
+    {
+      "code": "static-preview",
+      "message": "This is a static fixture with no computed spatial result.",
+      "severity": "info"
+    }
+  ]
+}

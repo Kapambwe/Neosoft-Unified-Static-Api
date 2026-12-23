@@ -1,0 +1,143 @@
+{
+  "fixtureSet": "processed-geospatial-response-preview-v1",
+  "districtName": "Chisamba",
+  "sourceRunIds": [
+    "chisamba-s2-2026-mar-aug-20261223T120000Z",
+    "chisamba-s2-dec2025-aug2026"
+  ],
+  "sourceProducts": [
+    "FAO WaPOR v3 L2-AETI-D, L2-T-D, L1-PCP-D, L1-RET-D, L2-QUAL-NDVI-D"
+  ],
+  "inputs": [
+    {
+      "path": "data/derived/satellite/chisamba-s2-2026-mar-aug-20261223T120000Z/chisamba-sentinel2-mar-aug-2026-centre-pivot-candidates.geojson",
+      "sha256": "943eacb962067c124b256692fce001380c8a4d1ff8d091d5478d07ff79019294",
+      "featureCount": 18
+    },
+    {
+      "path": "data/derived/vegetation-indices/chisamba-s2-dec2025-aug2026/chisamba-candidate-monthly-vegetation-indices.csv",
+      "sha256": "0851a00c8ba22ceb5e8dd5ed7925b2c9eb2ae90984415292fae4dd02b93c0f7f",
+      "nonNullObservationCount": 1728
+    },
+    {
+      "path": "data/derived/vegetation-indices/chisamba-s2-dec2025-aug2026/chisamba-monthly-vegetation-index-summary.csv",
+      "sha256": "297f554fd7df6ca842da01a288c5b37116fb91632977477edf5fd995cd7a0618",
+      "districtPeriodCount": 9
+    },
+    {
+      "path": "data/derived/evapotranspiration/chisamba-s2-2026-mar-aug-20261223T120000Z/wapor-v3/chisamba-centre-pivot-wapor-et-monitoring.geojson",
+      "sha256": "365ba0ac7ba8ca6e405a8786363c5b9e00997a3de95ec30e4d41df9810c78706",
+      "featureCount": 18
+    }
+  ],
+  "vegetationIndexProcessing": {
+    "area": "Chisamba District, Zambia",
+    "period": "2025-12/2026-08",
+    "observationCount": 9,
+    "indices": [
+      "NDVI",
+      "EVI",
+      "EVI2",
+      "SAVI",
+      "MSAVI2",
+      "GNDVI",
+      "NDMI",
+      "NDWI",
+      "MNDWI",
+      "NBR",
+      "NDBI",
+      "CIgreen"
+    ],
+    "resolutionMetres": 20,
+    "cloudMaskSclClassesExcluded": [
+      0,
+      1,
+      3,
+      8,
+      9,
+      10,
+      11
+    ],
+    "products": [
+      {
+        "observationDate": "2025-12-14",
+        "indicesSha256": "d6b0ec0f53cf2c61f25cc773079cadf0ffc03e8117004744414a527d409adccd",
+        "validPixelCount": 6548718,
+        "coveredPixelCount": 13035281,
+        "validPercentOfCoveredPixels": 50.238
+      },
+      {
+        "observationDate": "2026-01-03",
+        "indicesSha256": "cb920e2680bcc0d79aa7c078df2069e40a13a4b2536e53ed935ef88ad5363b54",
+        "validPixelCount": 12391143,
+        "coveredPixelCount": 13035281,
+        "validPercentOfCoveredPixels": 95.059
+      },
+      {
+        "observationDate": "2026-02-27",
+        "indicesSha256": "b8ab8865e64ff79c24fe6ae31ba222b48ef8763f79dbcdd11284f015d309d144",
+        "validPixelCount": 6351498,
+        "coveredPixelCount": 13035281,
+        "validPercentOfCoveredPixels": 48.725
+      },
+      {
+        "observationDate": "2026-03-29",
+        "indicesSha256": "171839fb3ba7c085c1426a9046d3623797467b2ffffaba35a4b85895f8ddbdf0",
+        "validPixelCount": 4384773,
+        "coveredPixelCount": 13035281,
+        "validPercentOfCoveredPixels": 33.638
+      },
+      {
+        "observationDate": "2026-04-30",
+        "indicesSha256": "3955f8e642c3f0769fa15fdbf4dd64bb9e5c8403fef2bb25cc01bf065036cdc8",
+        "validPixelCount": 12170539,
+        "coveredPixelCount": 13035281,
+        "validPercentOfCoveredPixels": 93.366
+      },
+      {
+        "observationDate": "2026-05-30",
+        "indicesSha256": "2c3bcab9650f10e4d03ce7cb71e825d20cc7d07928d1d03c4ec8359e9325a4f5",
+        "validPixelCount": 13015842,
+        "coveredPixelCount": 13035281,
+        "validPercentOfCoveredPixels": 99.851
+      },
+      {
+        "observationDate": "2026-06-19",
+        "indicesSha256": "2e4f4dd251fc86d2cf8494128689edf3da6f008bcbb11e51d553bd957f49c1cf",
+        "validPixelCount": 13035148,
+        "coveredPixelCount": 13035281,
+        "validPercentOfCoveredPixels": 99.999
+      },
+      {
+        "observationDate": "2026-07-29",
+        "indicesSha256": "212acd32aa6668d4264d8665dbbe499a040aca0a15a1825cc1076f5017b18afe",
+        "validPixelCount": 13035280,
+        "coveredPixelCount": 13035281,
+        "validPercentOfCoveredPixels": 100.0
+      },
+      {
+        "observationDate": "2026-08-26",
+        "indicesSha256": "073751bffdd552414e2b35dec2c8e1b7e40672d3090b7ff2cf995a45eefb7c89",
+        "validPixelCount": 13035270,
+        "coveredPixelCount": 13035281,
+        "validPercentOfCoveredPixels": 100.0
+      }
+    ],
+    "limitations": [
+      "One selected observation per month, not a multi-scene monthly median composite.",
+      "Cloud and shadow filtering follows Sentinel-2 SCL classes and can leave sparse valid pixels.",
+      "Candidate polygons are image-derived screening geometries, not cadastral parcels."
+    ]
+  },
+  "publication": {
+    "publicVisible": false,
+    "requiresHumanReview": true
+  },
+  "limitations": [
+    "Candidate polygons are screening geometry and are not cadastral parcels or verified farms.",
+    "The nine Sentinel-2 observations are one selected acquisition per month, not monthly median mosaics.",
+    "Rows with null statistics are omitted from AgricultureFieldObservation and remain documented in the source CSV.",
+    "WaPOR evapotranspiration is a model estimate. Precipitation and reference ET have coarser spatial support than candidate polygons.",
+    "District-wide vegetation-index summary has no dedicated current WebApp DTO. It is retained in this manifest until an explicit product contract is added."
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "water",
+    "name": "Water resources",
+    "domain": 0,
+    "description": "Source-derived OpenStreetMap water features for local preview. Coverage and tags vary by province.",
+    "color": "#168aad",
+    "defaultVisible": false
+  },
+  {
+    "id": "land-cover",
+    "name": "Land cover screening",
+    "domain": 3,
+    "description": "District-scoped satellite land-cover screening. Classes are exploratory and not authoritative parcel boundaries.",
+    "color": "#E7C547",
+    "defaultVisible": true
+  },
+  {
+    "id": "wetlands",
+    "name": "Wetlands",
+    "domain": 0,
+    "description": "Wetland-tagged source features from the HOTOSM Zambia Waterways release.",
+    "color": "#2a9d8f",
+    "defaultVisible": false
+  },
+  {
+    "id": "lakes",
+    "name": "Lakes",
+    "domain": 0,
+    "description": "Lake and reservoir-tagged source features from the HOTOSM Zambia Waterways release.",
+    "color": "#168aad",
+    "defaultVisible": false
+  },
+  {
+    "id": "rivers",
+    "name": "Rivers",
+    "domain": 0,
+    "description": "River-tagged source features from the HOTOSM Zambia Waterways release.",
+    "color": "#277da1",
+    "defaultVisible": false
+  },
+  {
+    "id": "streams",
+    "name": "Streams",
+    "domain": 0,
+    "description": "Stream-tagged source features. River-join details are not supplied by this source.",
+    "color": "#4d908e",
+    "defaultVisible": false
+  },
+  {
+    "id": "dams",
+    "name": "Dams",
+    "domain": 0,
+    "description": "Dam-tagged source features from the HOTOSM Zambia Waterways release.",
+    "color": "#577590",
+    "defaultVisible": false
+  },
+  {
+    "id": "forest",
+    "name": "Forests",
+    "domain": 1,
+    "description": "No verified source-backed forest records are included in this preview.",
+    "color": "#588157",
+    "defaultVisible": false
+  },
+  {
+    "id": "mining",
+    "name": "Mining",
+    "domain": 2,
+    "description": "No mining records are included until source publication metadata is verified.",
+    "color": "#bc6c25",
+    "defaultVisible": false
+  },
+  {
+    "id": "agriculture",
+    "name": "Agriculture",
+    "domain": 3,
+    "description": "Downloaded agriculture data is tabular and has no verified map geometry in this preview.",
+    "color": "#7cb518",
+    "defaultVisible": false
+  },
+  {
+    "id": "council",
+    "name": "Council land",
+    "domain": 4,
+    "description": "No verified council-land source dataset is included in this preview.",
+    "color": "#6c757d",
+    "defaultVisible": false
+  },
+  {
+    "id": "land",
+    "name": "Land",
+    "domain": 5,
+    "description": "No verified public land-parcel source dataset is included in this preview.",
+    "color": "#a98467",
+    "defaultVisible": false
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "passportId": "",
+  "commodityType": "",
+  "status": "Unavailable",
+  "harvestDate": "2026-12-21T00:00:00Z",
+  "district": "",
+  "province": "",
+  "validationStatus": "Unavailable",
+  "areaHectares": 0,
+  "generalizedGeometryJson": null,
+  "h3Cells": [],
+  "privacyNote": "No approved sample record."
+}

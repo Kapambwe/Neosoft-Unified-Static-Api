@@ -1,0 +1,80 @@
+name: Deploy Neosoft Unified Static API to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: neosoft-unified-static-api-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate API fixtures
+        run: python tools/build_site.py validate
+      - name: Run Python tests
+        run: python -m unittest discover -s tests -v
+      - name: Run Pages Function contract tests
+        run: node --test tests/*.test.mjs
+      - name: Build and materialize Pages artifact
+        shell: pwsh
+        run: |
+          python tools/build_site.py build
+          $output = Join-Path $env:RUNNER_TEMP 'neosoft-static-api-pages'
+          python tools/build_github_pages_site.py --output $output
+          if ($LASTEXITCODE -ne 0) { throw 'Pages candidate build failed.' }
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/neosoft-static-api-pages
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  smoke-test:
+    needs: deploy
+    runs-on: ubuntu-latest
+    env:
+      PAGES_URL: ${{ needs.deploy.outputs.page_url }}
+    steps:
+      - name: Verify published API routes
+        shell: pwsh
+        run: |
+          $root = $env:PAGES_URL.TrimEnd('/')
+          $layersResponse = Invoke-WebRequest -Uri "$root/api/public/geospatial/layers" -TimeoutSec 30
+          $layers = $layersResponse.Content | ConvertFrom-Json
+          if (-not $layers -or -not ($layers | Where-Object id -eq 'water')) { throw 'Layer catalogue check failed.' }
+          $agricultureResponse = Invoke-WebRequest -Uri "$root/api/public/geospatial/agriculture/boundaries" -TimeoutSec 30
+          $agriculture = $agricultureResponse.Content | ConvertFrom-Json
+          if ($null -eq $agriculture.items) { throw 'Agriculture boundaries response has no items envelope.' }
+          Write-Host "Published static API checks passed at $root"

@@ -1,0 +1,21 @@
+{
+  "datasetId": "zambia-waterways",
+  "pipelineRunId": "20261221T075517Z-c6e06ed4",
+  "sourceFeatureCount": 73239,
+  "selectedPreviewCounts": {
+    "wetlands": 10,
+    "lakes": 10,
+    "rivers": 10,
+    "streams": 10,
+    "dams": 10
+  },
+  "selection": "Up to 1 source features per category and province, preferring named records. This is not a complete national layer.",
+  "provider": "HOTOSM Zambia Waterways, derived from OpenStreetMap",
+  "license": "ODbL-1.0",
+  "snapshotDate": "2026-12-01",
+  "sourceSha256": "f06b77dae3aef6307534da47d71488dda07bdb1750c40a65129aae6684e16c74",
+  "verifiedPartitionCount": 10,
+  "publishable": false,
+  "publicationCaveat": "Local UI preview only until the pipeline's publication review is complete.",
+  "unassignedSourceFeatureCount": 369
+}

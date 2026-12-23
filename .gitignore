@@ -1,0 +1,7 @@
+site/
+site-github-pages/
+.tmp/
+.wrangler/
+node_modules/
+__pycache__/
+*.py[cod]

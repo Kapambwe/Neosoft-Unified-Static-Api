@@ -1,0 +1,577 @@
+{
+  "schemaVersion": 1,
+  "fixtureSet": "zambia-source-preview-20261221-v1",
+  "dataClassification": "source-derived-preview-sample",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "limitations": [
+    "UI testing only. Not authoritative or production data."
+  ],
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/agriculture/boundaries",
+      "fixture": "geospatial/agriculture-boundaries.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/agriculture/digital-passports/{passportId}/origin",
+      "fixture": "geospatial/agriculture-passport-origin.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/agriculture/field-observations",
+      "fixture": "geospatial/agriculture-field-observations.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/agriculture/h3/aggregate",
+      "fixture": "geospatial/agriculture-h3.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/agriculture/observations",
+      "fixture": "geospatial/agriculture-observations.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "POST",
+      "path": "/api/public/geospatial/analysis",
+      "fixture": "geospatial/analysis-result.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored",
+      "readOnly": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/catalogue",
+      "fixture": "geospatial/catalogue.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/catalogue/{publicId}",
+      "fixture": "geospatial/catalogue-item.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/encroachment/alerts",
+      "fixture": "geospatial/encroachment-alerts.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/encroachment/summary",
+      "fixture": "geospatial/encroachment-summary.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/carbon-credits",
+      "fixture": "geospatial/forest-carbon-credits.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/carbon-projects",
+      "fixture": "geospatial/forest-carbon-projects.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/h3",
+      "fixture": "geospatial/forest-h3.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/indicators",
+      "fixture": "geospatial/forest-indicators.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/initiatives",
+      "fixture": "geospatial/forest-initiatives.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/initiatives/{publicId}",
+      "fixture": "geospatial/forest-initiative-detail.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/initiatives/{publicId}/carbon-accounting",
+      "fixture": "geospatial/forest-carbon-accounting.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/initiatives/{publicId}/mrv-evidence",
+      "fixture": "geospatial/forest-mrv-evidence.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/initiatives/{publicId}/registry-reconciliation",
+      "fixture": "geospatial/forest-registry-reconciliation.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/managed-areas",
+      "fixture": "geospatial/forest-managed-areas.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/sustainability",
+      "fixture": "geospatial/forest-sustainability.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/applications",
+      "fixture": "geospatial/land-applications.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/boundaries",
+      "fixture": "geospatial/land-boundaries.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/changes",
+      "fixture": "geospatial/land-changes.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/conflicts",
+      "fixture": "geospatial/land-conflicts.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/disputes",
+      "fixture": "geospatial/land-disputes.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/h3",
+      "fixture": "geospatial/land-h3.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/intersections",
+      "fixture": "geospatial/land-intersections.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/parcels",
+      "fixture": "geospatial/land-parcels.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/parcels/{publicId}",
+      "fixture": "geospatial/land-parcel.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/summary",
+      "fixture": "geospatial/land-summary.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis",
+      "fixture": "geospatial/empty-array.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/analysis",
+      "fixture": "geospatial/empty-array.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/degradation",
+      "fixture": "geospatial/empty-array.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/download",
+      "fixture": "geospatial/landscape-download.json",
+      "contentType": "application/geo+json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/h3",
+      "fixture": "geospatial/empty-array.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/infrastructure/analysis",
+      "fixture": "geospatial/landscape-infrastructure-analysis.json",
+      "contentType": "application/geo+json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/infrastructure/assets",
+      "fixture": "geospatial/landscape-infrastructure-assets.json",
+      "contentType": "application/geo+json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/integrations",
+      "fixture": "geospatial/empty-array.json",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/layers",
+      "fixture": "geospatial/empty-array.json",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/layers/{layerId}/features",
+      "fixture": "geospatial/empty-array.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/lineage",
+      "fixture": "geospatial/empty-array.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/methodology",
+      "fixture": "geospatial/landscape-methodology.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/quality",
+      "fixture": "geospatial/empty-array.json",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/quality-report",
+      "fixture": "geospatial/landscape-quality-report.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers",
+      "fixture": "geospatial/layers.json",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/agriculture/features",
+      "fixture": "geospatial/agriculture.json",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/council/features",
+      "fixture": "geospatial/council.json",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/dams/features",
+      "fixture": "geospatial/dams.json",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/forest/features",
+      "fixture": "geospatial/forest.json",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/lakes/features",
+      "fixture": "geospatial/lakes.json",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/land-cover/features",
+      "fixture": "geospatial/land-cover.json",
+      "contentType": "application/geo+json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/land/features",
+      "fixture": "geospatial/land.json",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/mining/features",
+      "fixture": "geospatial/mining.json",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/rivers/features",
+      "fixture": "geospatial/rivers.json",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/streams/features",
+      "fixture": "geospatial/streams.json",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/wetlands/features",
+      "fixture": "geospatial/wetlands.json",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/{layerId}/features",
+      "fixture": "geospatial/empty-array.json",
+      "contentType": "application/geo+json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/alternative-causes",
+      "fixture": "geospatial/mining-alternative-causes.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/analysis",
+      "fixture": "geospatial/mining-analysis.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/blocks",
+      "fixture": "geospatial/mining-blocks.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/compliance",
+      "fixture": "geospatial/mining-compliance.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/disturbance",
+      "fixture": "geospatial/mining-disturbance.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/h3",
+      "fixture": "geospatial/mining-h3.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/productivity",
+      "fixture": "geospatial/mining-productivity.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/raster-timeline",
+      "fixture": "geospatial/mining-raster-timeline.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/reports",
+      "fixture": "geospatial/reports.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/reports/{reportId}",
+      "fixture": "geospatial/report.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/satellite/scenes",
+      "fixture": "geospatial/satellite-scenes.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/analysis-products",
+      "fixture": "geospatial/water-analysis-products.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/catchments",
+      "fixture": "geospatial/catchments.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/catchments/{publicId}",
+      "fixture": "geospatial/catchment-detail.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/features",
+      "fixture": "geospatial/water-features.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/geometries",
+      "fixture": "geospatial/water-geometries.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/h3",
+      "fixture": "geospatial/water-h3.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/indicators",
+      "fixture": "geospatial/water-indicators.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/level-summary",
+      "fixture": "geospatial/water-level-summary.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/observations",
+      "fixture": "geospatial/water-observations.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/quality-summary",
+      "fixture": "geospatial/water-quality-summary.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/risk-summary",
+      "fixture": "geospatial/water-risk-summary.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/waterbodies",
+      "fixture": "geospatial/waterbodies.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "fixture": "geospatial/waterbody.json",
+      "contentType": "application/json",
+      "queryPolicy": "ignored",
+      "staticExpansion": {
+        "collectionFixture": "geospatial/waterbodies.json",
+        "collectionProperty": "items",
+        "parameter": "publicId",
+        "keyProperty": "publicId"
+      }
+    }
+  ]
+}
