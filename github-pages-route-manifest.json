@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 1,
+  "fixtureSet": "zambia-source-preview-20261221-v1",
+  "dataClassification": "source-derived-preview-sample",
+  "apiRoutes": [
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/agriculture/boundaries",
+      "file": "api/public/geospatial/agriculture/boundaries/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/agriculture/field-observations",
+      "file": "api/public/geospatial/agriculture/field-observations/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/agriculture/h3/aggregate",
+      "file": "api/public/geospatial/agriculture/h3/aggregate/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/agriculture/observations",
+      "file": "api/public/geospatial/agriculture/observations/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/catalogue",
+      "file": "api/public/geospatial/catalogue/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/encroachment/alerts",
+      "file": "api/public/geospatial/encroachment/alerts/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/encroachment/summary",
+      "file": "api/public/geospatial/encroachment/summary/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/carbon-credits",
+      "file": "api/public/geospatial/forest/carbon-credits/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/carbon-projects",
+      "file": "api/public/geospatial/forest/carbon-projects/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/h3",
+      "file": "api/public/geospatial/forest/h3/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/indicators",
+      "file": "api/public/geospatial/forest/indicators/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/initiatives",
+      "file": "api/public/geospatial/forest/initiatives/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/managed-areas",
+      "file": "api/public/geospatial/forest/managed-areas/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/sustainability",
+      "file": "api/public/geospatial/forest/sustainability/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/applications",
+      "file": "api/public/geospatial/land/applications/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/boundaries",
+      "file": "api/public/geospatial/land/boundaries/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/changes",
+      "file": "api/public/geospatial/land/changes/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/conflicts",
+      "file": "api/public/geospatial/land/conflicts/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/disputes",
+      "file": "api/public/geospatial/land/disputes/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/h3",
+      "file": "api/public/geospatial/land/h3/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/intersections",
+      "file": "api/public/geospatial/land/intersections/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/parcels",
+      "file": "api/public/geospatial/land/parcels/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/summary",
+      "file": "api/public/geospatial/land/summary/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis",
+      "file": "api/public/geospatial/landscape-analysis/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/analysis",
+      "file": "api/public/geospatial/landscape-analysis/analysis/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/degradation",
+      "file": "api/public/geospatial/landscape-analysis/degradation/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/download",
+      "file": "api/public/geospatial/landscape-analysis/download/index.html",
+      "contentType": "application/geo+json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/h3",
+      "file": "api/public/geospatial/landscape-analysis/h3/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/infrastructure/analysis",
+      "file": "api/public/geospatial/landscape-analysis/infrastructure/analysis/index.html",
+      "contentType": "application/geo+json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/infrastructure/assets",
+      "file": "api/public/geospatial/landscape-analysis/infrastructure/assets/index.html",
+      "contentType": "application/geo+json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/integrations",
+      "file": "api/public/geospatial/landscape-analysis/integrations/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/layers",
+      "file": "api/public/geospatial/landscape-analysis/layers/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/lineage",
+      "file": "api/public/geospatial/landscape-analysis/lineage/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/methodology",
+      "file": "api/public/geospatial/landscape-analysis/methodology/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/quality",
+      "file": "api/public/geospatial/landscape-analysis/quality/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/quality-report",
+      "file": "api/public/geospatial/landscape-analysis/quality-report/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers",
+      "file": "api/public/geospatial/layers/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/agriculture/features",
+      "file": "api/public/geospatial/layers/agriculture/features/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/council/features",
+      "file": "api/public/geospatial/layers/council/features/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/dams/features",
+      "file": "api/public/geospatial/layers/dams/features/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/forest/features",
+      "file": "api/public/geospatial/layers/forest/features/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/lakes/features",
+      "file": "api/public/geospatial/layers/lakes/features/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/land-cover/features",
+      "file": "api/public/geospatial/layers/land-cover/features/index.html",
+      "contentType": "application/geo+json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/land/features",
+      "file": "api/public/geospatial/layers/land/features/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/mining/features",
+      "file": "api/public/geospatial/layers/mining/features/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/rivers/features",
+      "file": "api/public/geospatial/layers/rivers/features/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/streams/features",
+      "file": "api/public/geospatial/layers/streams/features/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/wetlands/features",
+      "file": "api/public/geospatial/layers/wetlands/features/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/alternative-causes",
+      "file": "api/public/geospatial/mining/alternative-causes/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/analysis",
+      "file": "api/public/geospatial/mining/analysis/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/blocks",
+      "file": "api/public/geospatial/mining/blocks/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/compliance",
+      "file": "api/public/geospatial/mining/compliance/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/disturbance",
+      "file": "api/public/geospatial/mining/disturbance/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/h3",
+      "file": "api/public/geospatial/mining/h3/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/productivity",
+      "file": "api/public/geospatial/mining/productivity/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/mining/raster-timeline",
+      "file": "api/public/geospatial/mining/raster-timeline/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/reports",
+      "file": "api/public/geospatial/reports/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/satellite/scenes",
+      "file": "api/public/geospatial/satellite/scenes/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/analysis-products",
+      "file": "api/public/geospatial/water/analysis-products/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/catchments",
+      "file": "api/public/geospatial/water/catchments/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/features",
+      "file": "api/public/geospatial/water/features/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/geometries",
+      "file": "api/public/geospatial/water/geometries/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/h3",
+      "file": "api/public/geospatial/water/h3/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/indicators",
+      "file": "api/public/geospatial/water/indicators/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/level-summary",
+      "file": "api/public/geospatial/water/level-summary/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/observations",
+      "file": "api/public/geospatial/water/observations/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/quality-summary",
+      "file": "api/public/geospatial/water/quality-summary/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/risk-summary",
+      "file": "api/public/geospatial/water/risk-summary/index.html",
+      "contentType": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/waterbodies",
+      "file": "api/public/geospatial/water/waterbodies/index.html",
+      "contentType": "application/json"
+    }
+  ],
+  "expandedRoutes": [
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/node/10580215985",
+      "file": "api/public/geospatial/water/waterbodies/node/10580215985/index.html",
+      "key": "node/10580215985"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/relation/10389356",
+      "file": "api/public/geospatial/water/waterbodies/relation/10389356/index.html",
+      "key": "relation/10389356"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/relation/12943867",
+      "file": "api/public/geospatial/water/waterbodies/relation/12943867/index.html",
+      "key": "relation/12943867"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/relation/17502715",
+      "file": "api/public/geospatial/water/waterbodies/relation/17502715/index.html",
+      "key": "relation/17502715"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/relation/18130599",
+      "file": "api/public/geospatial/water/waterbodies/relation/18130599/index.html",
+      "key": "relation/18130599"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/relation/20288866",
+      "file": "api/public/geospatial/water/waterbodies/relation/20288866/index.html",
+      "key": "relation/20288866"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/relation/9051968",
+      "file": "api/public/geospatial/water/waterbodies/relation/9051968/index.html",
+      "key": "relation/9051968"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/612061189",
+      "file": "api/public/geospatial/water/waterbodies/way/612061189/index.html",
+      "key": "way/612061189"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/877872872",
+      "file": "api/public/geospatial/water/waterbodies/way/877872872/index.html",
+      "key": "way/877872872"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/890754832",
+      "file": "api/public/geospatial/water/waterbodies/way/890754832/index.html",
+      "key": "way/890754832"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/relation/14371773",
+      "file": "api/public/geospatial/water/waterbodies/relation/14371773/index.html",
+      "key": "relation/14371773"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/relation/7224639",
+      "file": "api/public/geospatial/water/waterbodies/relation/7224639/index.html",
+      "key": "relation/7224639"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/relation/7653204",
+      "file": "api/public/geospatial/water/waterbodies/relation/7653204/index.html",
+      "key": "relation/7653204"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/relation/7879326",
+      "file": "api/public/geospatial/water/waterbodies/relation/7879326/index.html",
+      "key": "relation/7879326"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/relation/9176877",
+      "file": "api/public/geospatial/water/waterbodies/relation/9176877/index.html",
+      "key": "relation/9176877"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/1390974229",
+      "file": "api/public/geospatial/water/waterbodies/way/1390974229/index.html",
+      "key": "way/1390974229"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/311092785",
+      "file": "api/public/geospatial/water/waterbodies/way/311092785/index.html",
+      "key": "way/311092785"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/362714722",
+      "file": "api/public/geospatial/water/waterbodies/way/362714722/index.html",
+      "key": "way/362714722"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/572773603",
+      "file": "api/public/geospatial/water/waterbodies/way/572773603/index.html",
+      "key": "way/572773603"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/586350179",
+      "file": "api/public/geospatial/water/waterbodies/way/586350179/index.html",
+      "key": "way/586350179"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/node/4220381398",
+      "file": "api/public/geospatial/water/waterbodies/node/4220381398/index.html",
+      "key": "node/4220381398"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/1007714083",
+      "file": "api/public/geospatial/water/waterbodies/way/1007714083/index.html",
+      "key": "way/1007714083"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/1017498690",
+      "file": "api/public/geospatial/water/waterbodies/way/1017498690/index.html",
+      "key": "way/1017498690"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/1019081164",
+      "file": "api/public/geospatial/water/waterbodies/way/1019081164/index.html",
+      "key": "way/1019081164"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/1090132776",
+      "file": "api/public/geospatial/water/waterbodies/way/1090132776/index.html",
+      "key": "way/1090132776"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/1157391112",
+      "file": "api/public/geospatial/water/waterbodies/way/1157391112/index.html",
+      "key": "way/1157391112"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/1280599411",
+      "file": "api/public/geospatial/water/waterbodies/way/1280599411/index.html",
+      "key": "way/1280599411"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/662070871",
+      "file": "api/public/geospatial/water/waterbodies/way/662070871/index.html",
+      "key": "way/662070871"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/706699833",
+      "file": "api/public/geospatial/water/waterbodies/way/706699833/index.html",
+      "key": "way/706699833"
+    },
+    {
+      "method": "GET",
+      "template": "/api/public/geospatial/water/waterbodies/{publicId}",
+      "path": "/api/public/geospatial/water/waterbodies/way/993978166",
+      "file": "api/public/geospatial/water/waterbodies/way/993978166/index.html",
+      "key": "way/993978166"
+    }
+  ],
+  "unsupportedTemplates": [
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/agriculture/digital-passports/{passportId}/origin",
+      "reason": "A static file cannot match an arbitrary path parameter. Add a checked-in concrete expansion or change the shared contract."
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/catalogue/{publicId}",
+      "reason": "A static file cannot match an arbitrary path parameter. Add a checked-in concrete expansion or change the shared contract."
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/initiatives/{publicId}",
+      "reason": "A static file cannot match an arbitrary path parameter. Add a checked-in concrete expansion or change the shared contract."
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/initiatives/{publicId}/carbon-accounting",
+      "reason": "A static file cannot match an arbitrary path parameter. Add a checked-in concrete expansion or change the shared contract."
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/initiatives/{publicId}/mrv-evidence",
+      "reason": "A static file cannot match an arbitrary path parameter. Add a checked-in concrete expansion or change the shared contract."
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/forest/initiatives/{publicId}/registry-reconciliation",
+      "reason": "A static file cannot match an arbitrary path parameter. Add a checked-in concrete expansion or change the shared contract."
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/land/parcels/{publicId}",
+      "reason": "A static file cannot match an arbitrary path parameter. Add a checked-in concrete expansion or change the shared contract."
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/landscape-analysis/layers/{layerId}/features",
+      "reason": "A static file cannot match an arbitrary path parameter. Add a checked-in concrete expansion or change the shared contract."
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/layers/{layerId}/features",
+      "reason": "A static file cannot match an arbitrary path parameter. Add a checked-in concrete expansion or change the shared contract."
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/reports/{reportId}",
+      "reason": "A static file cannot match an arbitrary path parameter. Add a checked-in concrete expansion or change the shared contract."
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/geospatial/water/catchments/{publicId}",
+      "reason": "A static file cannot match an arbitrary path parameter. Add a checked-in concrete expansion or change the shared contract."
+    }
+  ],
+  "unsupportedMethods": [
+    {
+      "method": "POST",
+      "path": "/api/public/geospatial/analysis",
+      "reason": "GitHub Pages serves static GET files and cannot execute POST handlers."
+    }
+  ],
+  "limitations": [
+    "Query strings are ignored because Pages returns fixed response files.",
+    "POST is unavailable on GitHub Pages.",
+    "Cross-origin browser requests need the UI and fixture host on the same origin or an external CORS-enabled proxy."
+  ]
+}
